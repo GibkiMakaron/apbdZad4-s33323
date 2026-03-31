@@ -63,7 +63,15 @@ public sealed class ZadaniaLinq
     /// </summary>
     public IEnumerable<string> Zadanie04_PierwszyPrzedmiotAnalityczny()
     {
-        throw Niezaimplementowano(nameof(Zadanie04_PierwszyPrzedmiotAnalityczny));
+        var przedmiot = DaneUczelni.Przedmioty
+            .FirstOrDefault(p => p.Kategoria == "Analytics");
+
+        if (przedmiot == null)
+        {
+            return new List<string> { "Nie znaleziono przedmiotu z kategorii Analytics." };
+        }
+
+        return new List<string> { $"{przedmiot.Nazwa} {przedmiot.DataStartu:yyyy-MM-dd}" };
     }
 
     /// <summary>
