@@ -26,3 +26,4 @@ C:\Users\barte\Desktop\APBD\LinqConsoleLab.PL\obj\Debug\net9.0\refint\LinqConsol
 C:\Users\barte\Desktop\APBD\LinqConsoleLab.PL\obj\Debug\net9.0\LinqConsoleLab.PL.pdb
 C:\Users\barte\Desktop\APBD\LinqConsoleLab.PL\obj\Debug\net9.0\LinqConsoleLab.PL.genruntimeconfig.cache
 C:\Users\barte\Desktop\APBD\LinqConsoleLab.PL\obj\Debug\net9.0\ref\LinqConsoleLab.PL.dll
+C:\Users\barte\Desktop\APBD\LinqConsoleLab.PL\obj\Debug\net9.0\LinqConsoleLab.PL.sourcelink.json
